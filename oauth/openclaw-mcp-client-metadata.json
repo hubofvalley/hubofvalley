@@ -1,4 +1,5 @@
 {
+  "client_id": "https://hubofvalley.github.io/hubofvalley/oauth/openclaw-mcp-client-metadata.json",
   "client_name": "OpenClaw MCP",
   "client_uri": "https://github.com/openclaw/openclaw",
   "redirect_uris": ["http://127.0.0.1:18123/oauth/mcp/callback"],
