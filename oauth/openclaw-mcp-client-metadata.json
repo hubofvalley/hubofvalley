@@ -4,7 +4,8 @@
   "client_uri": "https://github.com/openclaw/openclaw",
   "redirect_uris": [
     "http://127.0.0.1:18123/oauth/mcp/callback",
-    "https://agvi-host.tail1a9d26.ts.net/oauth/mcp/callback"
+    "https://agvi-host.tail1a9d26.ts.net/oauth/mcp/callback",
+    "https://agvi-host.tail1a9d26.ts.net/oauth/provider/callback"
   ],
   "grant_types": [
     "authorization_code",
